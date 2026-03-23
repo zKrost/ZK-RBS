@@ -25,7 +25,7 @@ function App() {
             <rect width="40" height="40" rx="8" fill="var(--primary-color)"/>
             <path d="M10 20H30M10 14H30M10 26H20" stroke="white" strokeWidth="3" strokeLinecap="round"/>
           </svg>
-          <h1>RB<span>Config</span></h1>
+          <h1>zK-<span>Config</span></h1>
         </div>
         <p className="subtitle">Gerador de Scripts Mikrotik RouterOS</p>
       </header>
